@@ -1,4 +1,4 @@
-oU1TS [website](https://ou1ts.github.io/) / [Repository](https://github.com/oU1TS/ou1ts.github.io)
+oU1TS [Home](https://ou1ts.github.io/) / [Wiki](https://ou1ts.github.io/wiki.html)
 
 Join the Organization by filling out this [form](https://forms.gle/treGsBbsE3UTFUos9)
 ### Wiki Contents
