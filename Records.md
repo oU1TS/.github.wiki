@@ -61,7 +61,7 @@
     <a href="https://github.com/Reaper-X003">visit</a>
     <ul>
       <li>CSE256-WAD-Lab: <a href="https://github.com/Reaper-X003/JOBPRESS-Website-Design">Project</a></li>
-<li>CSE208-IP-Lab: <a href="https://github.com/Reaper-X003/JS_Lab_Tasks">Project</a></li>
+<li>CSE208-IP-Lab: <a href="https://github.com/Reaper-X003/JS_Lab_Tasks">Project</a> (Team)</li>
     </ul>
   </details>
   <details>
