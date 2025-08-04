@@ -89,7 +89,8 @@
 </details>
 <!-- End of Batch 52 -->
 
-
+<details>
+  <summary>Batch 43</summary>
 <details>
                             <summary>Muhammad Kamruzzaman Shishir</summary>
                                 <a href="https://github.com/MuhammadShishir">Visit
@@ -101,7 +102,7 @@
                                     </li>
                                 </ul>
                             </div>
-                        </details>
+                        </details></details>
 
 <!-- End of Batch 43 -->
 
